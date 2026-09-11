@@ -23,13 +23,13 @@ Set your Scopus API key as an environment variable named `SCOPUS`.
 #### Linux/macOS
 
 ```bash
-export SCOPUS="your_api_key"
+export scopus="your_api_key"
 ```
 
 #### Windows PowerShell
 
 ```powershell
-$env:SCOPUS="your_api_key"
+$env:scopus="your_api_key"
 ```
 
 Then run:
