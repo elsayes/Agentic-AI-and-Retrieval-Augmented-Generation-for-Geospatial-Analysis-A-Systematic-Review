@@ -37,22 +37,6 @@ Python 3.10+ with the following packages:
 ```bash
 pip install requests feedparser pandas openpyxl matplotlib pillow
 ```
-
-
-## Citation
-
-If you use this dataset or code in your research, please cite:
-
-```bibtex
-@article{elsayes2026agentic,
-  title   = {Agentic AI, RAG, and Hybrid Models for Geospatial Analysis: A Systematic Review},
-  author  = {Elsayes, Ziad and Hochmair, Hartwig H. and Jiang, Zhe},
-  journal = {International Journal of Digital Earth},
-  year    = {2026},
-  note    = {Submitted manuscript}
-}
-```
-
 ---
 
 ## License
